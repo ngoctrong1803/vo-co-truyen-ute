@@ -1,6 +1,7 @@
 import clubLogo from '../assets/images/dung-chung/logo/logo-clb.png'
 import { trainingTitle } from '../content/site.js'
 import JoinClubButton from './JoinClubButton.jsx'
+import MusicToggle from './MusicToggle.jsx'
 import ThemeToggle from './ThemeToggle.jsx'
 
 export default function SiteHeader({ page = 'home' }) {
@@ -21,6 +22,7 @@ export default function SiteHeader({ page = 'home' }) {
         </nav>
         <ThemeToggle />
         <JoinClubButton className="button header-action" />
+        <MusicToggle />
       </div>
     </header>
   )

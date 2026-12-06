@@ -120,6 +120,29 @@ nav a[aria-current="page"] { color: var(--gold); }
 .theme-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .theme-toggle svg { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; }
 
+.music-toggle {
+  position: fixed;
+  right: 1.25rem;
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .55rem .9rem;
+  border: 1px solid var(--gold);
+  border-radius: 100px;
+  color: var(--gold);
+  background: var(--surface);
+  box-shadow: 0 8px 24px #0005;
+  font: 700 .85rem var(--body-font);
+  cursor: pointer;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+.music-toggle:hover { transform: translateY(-3px); background: var(--dark); }
+.music-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.music-toggle svg { width: 1.2rem; height: 1.2rem; flex: 0 0 auto; }
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -974,6 +997,7 @@ h2 {
 @media (max-width: 600px) {
   .theme-toggle { min-width: 42px; padding-inline: .55rem; }
   .theme-toggle span { display: none; }
+  .music-toggle { right: 1rem; bottom: max(1rem, env(safe-area-inset-bottom)); }
   .activity-hero h1 { white-space: normal; }
   .training-page-hero h1 { font-size: clamp(1.65rem, 7vw, 2.2rem); }
   .training-page-hero::after { background: linear-gradient(90deg, #141211e8, #1412118a), linear-gradient(0deg, var(--dark), transparent 40%); }
